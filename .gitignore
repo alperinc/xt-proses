@@ -12,3 +12,4 @@ __pycache__/
 *.html
 *.svg
 *.log
+!interface.html

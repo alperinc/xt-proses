@@ -67,7 +67,7 @@ const konum = new Int16Array(ham.buffer, ham.byteOffset, ham.byteLength/2);
 const normal = new Int8Array(hamN.buffer, hamN.byteOffset, hamN.byteLength);
 
 const tuval = document.getElementById('tuval');
-const gl = tuval.getContext('webgl', {antialias:true, depth:true});
+const gl = tuval.getContext('webgl', {antialias:true, depth:true, preserveDrawingBuffer:true});
 if (!gl) document.body.innerHTML = '<p style="padding:20px">WebGL yok.</p>';
 
 const VS = `
