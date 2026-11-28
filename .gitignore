@@ -1,0 +1,14 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# CAD input files and generated outputs stay local
+*.x_t
+*.X_T
+*.x_b
+*.X_B
+*.json
+*.html
+*.svg
+*.log
